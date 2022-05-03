@@ -5,7 +5,7 @@ This is a place to reference various meetings, discussion, and presentations tha
 
 The USACE Hydrologic Engineering Center hosted a 3 days in-person and web based workshop for users and developers to discuss current and future issues with OpenDCS.
 
-The agenda 
+[[Agenda|/files/HEC2022/OpenDCS Workshop - Apr 26-28 - Davis, CA -Agenda.pdf]] that was mostly followed
 
 ## Tuesday
 
