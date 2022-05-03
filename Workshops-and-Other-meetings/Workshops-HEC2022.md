@@ -7,8 +7,45 @@ The USACE Hydrologic Engineering Center hosted a 3 days in-person and web based 
 
 [[Agenda|/files/HEC2022/OpenDCS Workshop - Apr 26-28 - Davis, CA -Agenda.pdf]] that was mostly followed
 
+The workshop was recorded but some information sanitation and bleeping is require so they will be uploaded and linked at a later date.
+
 ## Tuesday
+
+
+
+[[What Is OpenDCS|/files/WhatIsOpenDCS.pptx]]
+[[What is a Timeseries|/files/What is a timeseries.pptx]]
+Decodes - GOES pseudo binary and ASCII
+[[Decodes - Web|/files/OpenDCS Workshop - Apr 26-28 - Davis, CA -Agenda.pdf]]
+Decodes - SHEF  (no slides, all in recording)
+
+In the afternoon the developers, which had never all been in the same room before, got together to discuss
+current and future issues. 
+
+Amongst them we learn that one user had rewritten a tool called DCPMonitor that is a part of OpenDCS (not directly in the opendcs/opendcs repo)
+and another was about to. Both were unaware of DCPMonitor nor did they think to ask at the time. This is here as an example of why is it good to have 
+centralized places to list software and requirements.
+
+Some decisions were made:
+
+- keep ant as the build tool but make sure anyone starting can run a simple command to compile.
+- move documentation from word documents to ReStructured Text and read-the-docs
+- Our Java GUI client will stay even after we fleshed out the rest_api and web ui.
+- Logging, the logging structure will be investigated but likely stay as-is.
+- we will investigate create LRGS/Decodes DataSources for the various gov't dbs APIs (CWMS, HDB, USGS) to assist in data transfer between agencies and other real-time data users who use that data.
 
 ## Wednesday
 
+[[DECODES at Great Lakes (USACE LRE)/files/HEC_OPENDCS_GreatLakesWebData_2022-04.pptx]]
+Informal Discussion of DECODES and the DECODES language.
+[[Computation Processor|/files/OpenDCS Computation Processor.pptx]] - NOTE: unfinished due to time constraints but the basic idea is there
+[[USBR HDB Database|/files/2022WhatIsHDB.pptx]]
+[[Python Algorithms|/files/CCP-Python.pptx]] - given by Alex Flanigan
+
 ## Thursday
+
+Creating java algorithms - short overview; no presentation
+[[Development of OpenDCS|/files/The Future of Opendcs.pptx]] - originally given a the December STIWG; discusses ways vendors and others can contribute.
+[[Splitting up computations|/files/OpenDCS - Splitting Computations - 2022-04-28 - Daniel Osborne.pptx]]
+
+We continued discussing various needs like release cycles and communications channels for users and developers to get help.
