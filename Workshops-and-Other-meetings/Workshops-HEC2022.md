@@ -13,10 +13,10 @@ The workshop was recorded but some information sanitation and bleeping is requir
 
 
 
-[[What Is OpenDCS|/files/WhatIsOpenDCS.pptx]]
-[[What is a Timeseries|/files/What is a timeseries.pptx]]
+[[What Is OpenDCS|/files/HEC2022/WhatIsOpenDCS.pptx]]
+[[What is a Timeseries|/files/HEC2022/What is a timeseries.pptx]]
 Decodes - GOES pseudo binary and ASCII
-[[Decodes - Web|/files/OpenDCS Workshop - Apr 26-28 - Davis, CA -Agenda.pdf]]
+[[Decodes - Web|/files/HEC2022/OpenDCS Workshop - Apr 26-28 - Davis, CA -Agenda.pdf]]
 Decodes - SHEF  (no slides, all in recording)
 
 In the afternoon the developers, which had never all been in the same room before, got together to discuss
@@ -36,16 +36,16 @@ Some decisions were made:
 
 ## Wednesday
 
-[[DECODES at Great Lakes (USACE LRE)/files/HEC_OPENDCS_GreatLakesWebData_2022-04.pptx]]
+[[DECODES at Great Lakes (USACE LRE)|/files/HEC2022/HEC_OPENDCS_GreatLakesWebData_2022-04.pptx]]
 Informal Discussion of DECODES and the DECODES language.
-[[Computation Processor|/files/OpenDCS Computation Processor.pptx]] - NOTE: unfinished due to time constraints but the basic idea is there
-[[USBR HDB Database|/files/2022WhatIsHDB.pptx]]
-[[Python Algorithms|/files/CCP-Python.pptx]] - given by Alex Flanigan
+[[Computation Processor|/files/HEC2022/OpenDCS Computation Processor.pptx]] - NOTE: unfinished due to time constraints but the basic idea is there
+[[USBR HDB Database|/files/HEC2022/2022WhatIsHDB.pptx]]
+[[Python Algorithms|/files/HEC2022/CCP-Python.pptx]] - given by Alex Flanigan
 
 ## Thursday
 
 Creating java algorithms - short overview; no presentation
-[[Development of OpenDCS|/files/The Future of Opendcs.pptx]] - originally given a the December STIWG; discusses ways vendors and others can contribute.
-[[Splitting up computations|/files/OpenDCS - Splitting Computations - 2022-04-28 - Daniel Osborne.pptx]]
+[[Development of OpenDCS|/files/HEC2022/The Future of Opendcs.pptx]] - originally given a the December STIWG; discusses ways vendors and others can contribute.
+[[Splitting up computations|/files/HEC2022/OpenDCS - Splitting Computations - 2022-04-28 - Daniel Osborne.pptx]]
 
 We continued discussing various needs like release cycles and communications channels for users and developers to get help.
