@@ -11,6 +11,6 @@ Entries on this list should not be considered an endorsement by the OpenDCS team
 -->
 
  * [Precision Water Resource Engineering](https://precisionwre.com) supports OpenDCS usage primarily for the United States Bureau of Reclamation and the Hydrologic Database (HDB). [https://github.com/usbr/hdb](https://github.com/usbr/hdb) Primary contact: andrew@precisionwre.com or info@precisionwre.com 
-
+ * [Resource Management Associates](https://www.rmanet.com): OpenDCS development and support for the U.S. Army Corps of Engineers Corps Water Management System (CWMS) [https://www.hec.usace.army.mil/cwms](https://www.hec.usace.army.mil/cwms). Contact: Peter Morris <psmorris@rmanet.com>
    
    
