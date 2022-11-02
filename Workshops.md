@@ -59,3 +59,15 @@ Creating java algorithms - short overview; no presentation
 [[Splitting up computations|/files/HEC2022/OpenDCS - Splitting Computations - 2022-04-28 - Daniel Osborne.pptx]]
 
 We continued discussing various needs like release cycles and communications channels for users and developers to get help.
+
+### OpenDCS Virtual Workshop 11/1/2022 
+[CO-OPS OPENDCS Migration.pdf](https://github.com/opendcs/opendcs/files/9922584/CO-OPS.OPENDCS.Migration.pdf)
+
+[CO-OPS Primary Data Pathways.pdf](https://github.com/opendcs/opendcs/files/9922585/CO-OPS.Primary.Data.Pathways.pdf)
+
+[CO-OPS GOES Message Format.pdf](https://github.com/opendcs/opendcs/files/9922586/GOES.Message.Format.pdf)
+
+[Agenda - OpenDCS Virtual Workshop.pdf](https://github.com/opendcs/opendcs/files/9922595/Agenda.-.OpenDCS.Virtual.Workshop.pdf)
+
+
+
