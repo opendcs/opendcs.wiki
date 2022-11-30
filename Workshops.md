@@ -7,7 +7,7 @@ This is a place to reference various meetings, discussion, and presentations tha
 
 [CO-OPS GOES Message Format.pdf](https://github.com/opendcs/opendcs/files/9922586/GOES.Message.Format.pdf)
 
-[CENWP OpenDCS Summary.docx](https://github.com/opendcs/opendcs/files/10124475/CENWP_OpenDCS_efforts_summarized.docx)
+[CENWP OpenDCS Summary.pdf](https://github.com/opendcs/opendcs/files/10125460/CENWP_OpenDCS_efforts_summarized.pdf)
 
 [Agenda - OpenDCS Virtual Workshop.pdf](https://github.com/opendcs/opendcs/files/9922595/Agenda.-.OpenDCS.Virtual.Workshop.pdf)
 
