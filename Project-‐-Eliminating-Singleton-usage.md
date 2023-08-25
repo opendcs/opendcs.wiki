@@ -15,3 +15,10 @@ Most of the GUI elements reference a static instance of their parent, however th
 ## The plan
 
 For now I will continue to review all the relevant code. I'm also in the process of trying to create some GUI tests and having injected depedency will make mocks easier, however I suspect they will be unfortunately bulky.
+
+UPDATE: 2023-08-25
+
+There are some GUI tests in place so there is now a framework for getting setup.
+The SiteListPanel and Dialog appear to be the easier contender for migrating away from static references. It only uses `Enum`, `EnumValues`, and `Sites` who's retrieve can be trivially changed to functions in a "DecodesDatabase" interface.
+
+This particular GUI also looks ripe for general improvement in code flow and determining how and what it renders. Once those above changes are in place and tests are written that will be a good next step; such as for CWMS dynamic columns for aliases and using the builtin Jtable sorting.
