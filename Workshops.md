@@ -8,6 +8,7 @@ This is a place to reference various meetings, discussion, and presentations tha
 
 [CO-OPS OPENDCS Migration -2023-08-07.pptx.pdf](https://github.com/opendcs/opendcs/files/12475407/CO-OPS.OPENDCS.Migration.-2023-08-07.pptx.pdf)
 
+[Notes - Virtual OpenDCS Workshop.pdf](https://github.com/opendcs/opendcs/files/12475502/Notes.-.Virtual.OpenDCS.Workshop.pdf)
 
 # OpenDCS Virtual Workshop 11/1/2022
 [CO-OPS OPENDCS Migration.pdf](https://github.com/opendcs/opendcs/files/9922584/CO-OPS.OPENDCS.Migration.pdf)
