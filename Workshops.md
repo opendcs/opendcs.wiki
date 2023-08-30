@@ -1,4 +1,13 @@
 This is a place to reference various meetings, discussion, and presentations that may have happened.
+# OpenDCS Virtual Workshop 8/29/2023
+[OpenDCS Virtual Workshop (8-29-23).pdf](https://github.com/opendcs/opendcs/files/12475376/OpenDCS.Virtual.Workshop.8-29-23.pdf)
+
+[Webinar_OPENDCS_WebScrappingOverview_2023_08-29.pptx](https://github.com/opendcs/opendcs/files/12475391/Webinar_OPENDCS_WebScrappingOverview_2023_08-29.pptx)
+
+[Webinar_OPENDCS_UsingOPENDCSScreeningEditor_2023_08-29.pptx](https://github.com/opendcs/opendcs/files/12475393/Webinar_OPENDCS_UsingOPENDCSScreeningEditor_2023_08-29.pptx)
+
+[CO-OPS OPENDCS Migration -2023-08-07.pptx.pdf](https://github.com/opendcs/opendcs/files/12475407/CO-OPS.OPENDCS.Migration.-2023-08-07.pptx.pdf)
+
 
 # OpenDCS Virtual Workshop 11/1/2022
 [CO-OPS OPENDCS Migration.pdf](https://github.com/opendcs/opendcs/files/9922584/CO-OPS.OPENDCS.Migration.pdf)
