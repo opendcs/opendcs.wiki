@@ -1,0 +1,25 @@
+Here are some settings that were useful in running OpenDCS in the debugger inside IntelliJ.
+
+Currently Java 1.8 is used
+
+File->Project Structure->SDKs   =   C:\Programs\Java\jdk1.8.0
+
+![image](https://github.com/opendcs/opendcs/assets/4818531/fae1f19f-e238-4fb9-b890-315aad74a526)
+Set ivy dependencies (need a successful build before path: c:\project\opendcds\build\ivy\runtime  is valid)
+
+![image](https://github.com/opendcs/opendcs/assets/4818531/19545f48-810f-4f99-b990-57fc52fa1d53)
+
+
+Using program arguments copied from opendcs\bin\decj.bat
+
+```
+-DDCSTOOL_HOME=C:\bin\OPENDCS-7.0.8 -DDECODES_INSTALL_DIR=C:\bin\OPENDCS-7.0.8 -DDCSTOOL_USERDIR=C:\bin\OPENDCS-7.0.8 
+```
+![image](https://github.com/opendcs/opendcs/assets/4818531/1dbe01b6-defd-4637-becb-628b49cfb18e)
+
+
+In the window (View -> Tool Windows->Ant)  Right click 'OPENDCS Toolkit' then select properties, then Execution.  The Ant version with IntelliJ was not new enough.  Using version 1.10.14
+
+![image](https://github.com/opendcs/opendcs/assets/4818531/5a168450-5790-4991-b2ed-06b8d89bbe12)
+
+
