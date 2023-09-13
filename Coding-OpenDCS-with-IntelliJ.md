@@ -18,7 +18,7 @@ Using program arguments copied from opendcs\bin\decj.bat
 ![image](https://github.com/opendcs/opendcs/assets/4818531/1dbe01b6-defd-4637-becb-628b49cfb18e)
 
 
-In the window (View -> Tool Windows->Ant)  Right click 'OPENDCS Toolkit' then select properties, then Execution.  The Ant version with IntelliJ was not new enough.  Using version 1.10.14
+In the window (View -> Tool Windows->Ant)  Right click 'OPENDCS Toolkit' then select properties, then Execution.  The Ant version with IntelliJ was not new enough.  Using version 1.10.14. (Minimum Ant version is 1.10.12 to support a parameter for test reporting.)
 
 ![image](https://github.com/opendcs/opendcs/assets/4818531/5a168450-5790-4991-b2ed-06b8d89bbe12)
 
