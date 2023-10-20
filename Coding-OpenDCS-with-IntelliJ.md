@@ -5,9 +5,10 @@ Currently Java 1.8 is used
 File->Project Structure->SDKs   =   C:\Programs\Java\jdk1.8.0
 
 ![image](https://github.com/opendcs/opendcs/assets/4818531/fae1f19f-e238-4fb9-b890-315aad74a526)
-Set ivy dependencies (need a successful build before path: c:\project\opendcds\build\ivy\runtime  is valid)
+Set ivy dependencies (You need a successful build before paths under .\opendcds\build\ivy are valid)
 
-![image](https://github.com/opendcs/opendcs/assets/4818531/19545f48-810f-4f99-b990-57fc52fa1d53)
+![image](https://github.com/opendcs/opendcs/assets/4818531/42c031d3-29db-4805-b749-ffdb03336fd2)
+
 
 
 Using program arguments copied from opendcs\bin\decj.bat
