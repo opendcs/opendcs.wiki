@@ -7,6 +7,10 @@ cd \project
 git clone https://github.com/opendcs/opendcs.git
 cd opendcs
 ant jar
+
+Open the opendcs/README.md file
+ -Under General Development section
+    -run the ant test at the command prompt
 ```
 
 File->Project Structure->SDKs   =   C:\Programs\Java\jdk1.8.0
