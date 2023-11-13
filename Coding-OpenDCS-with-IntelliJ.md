@@ -13,6 +13,7 @@ File->Project Structure->SDKs   =   C:\Programs\Java\jdk1.8.0
 
 ![image](https://github.com/opendcs/opendcs/assets/4818531/fae1f19f-e238-4fb9-b890-315aad74a526)
 Set ivy dependencies (You need a successful build before paths under .\opendcds\build\ivy are valid)
+To set that click (+)  Add Jar or Directory.  Select directories as shown.
 
 ![image](https://github.com/opendcs/opendcs/assets/4818531/42c031d3-29db-4805-b749-ffdb03336fd2)
 
