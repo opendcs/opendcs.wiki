@@ -2,6 +2,9 @@ Here are some settings that were useful in running OpenDCS in the debugger insid
 
 Currently Java 1.8 is used
 
+git clone https://github.com/opendcs/opendcs.git
+
+
 File->Project Structure->SDKs   =   C:\Programs\Java\jdk1.8.0
 
 ![image](https://github.com/opendcs/opendcs/assets/4818531/fae1f19f-e238-4fb9-b890-315aad74a526)
