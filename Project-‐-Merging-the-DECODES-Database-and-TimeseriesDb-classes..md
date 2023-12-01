@@ -19,6 +19,12 @@ classDiagram
    class DatabaseIO
       DatabaseIO : public static makeDatabaseIO(int type, String url)
 
+   class DatabaseConnectionOwner {
+     -java.sql.Connection conn : an assumed single jdbc Connection
+     Dao make<something>Dao()
+
+   }
+
    class Database {
       private static Database _db 
      
@@ -31,18 +37,19 @@ classDiagram
 
    Database --* DatabaseIO
 
-   SqlDatabaseIO <|-- DatabaseIO
+   SqlDatabaseIO --|> DatabaseIO
+   SqlDatabaseIO --|> DatabaseConnectionOwner
 
   class TimeseriesDb {
      public static connect(url, username, password)
      public make<Multiple>Dao()
   }
 
+  TimeseriesDb --|> DatabaseConnectionOwner
   TimeseriesDb --* SqlDatabaseIO
   note for TimeseriesDb "Uses SqlDatabaseIO static member to get 'decodes database version'"
 
-  TimeseriesDb --* Database 
-  note for TimeseriesDb "calls static getDb() to then retrieve unit conversion from the decodes database"
+  TimeseriesDb --* Database : calls static getDb() to then retrieve unit <br/>conversion from the decodes database.<br/>Database *must* already be initialized
 
 ```
 
