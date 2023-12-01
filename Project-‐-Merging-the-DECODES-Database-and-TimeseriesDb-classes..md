@@ -1,0 +1,75 @@
+# Purpose
+
+To simplify various database operations. Currently two "independent" database classes `decodes.db.Database`  and `decodes.tsdb.Timeseries` are required depending on the exact operations.
+
+`decodes.db.Database` requires a `DatabaseIO` implementation and supports an XML implementation and has multiple public members for data.
+`decodes.tsdb.TimeseriesDb` supports some of the DECODES data directly with DAO objects and others requires the Database for others.
+
+Additional a non-zero number of subordinate objects call the static `Database::getDb()` to initialize themselves as owned by a given instance. `decodes.db.Database` basically acts as a singleton but if you look a DbImport two instances *do* need to be maintained, one to read the XML export file and another to stuff the data in.
+
+To simplify things it would be good to merge to a single `DcsDatabase` the contains a minimal set of features that each implementation must provide, or it's possible that a simple abstract class with some concrete implementations of a few things would suffice.
+
+So currently we have
+
+```mermaid
+---
+title: Current situation
+---
+classDiagram
+   class DatabaseIO
+      DatabaseIO : public static makeDatabaseIO(int type, String url)
+
+   class Database {
+      private static Database _db 
+     
+      private DatabaseIO dbIo
+
+      public EnumList enumList
+       ... Additional data lists
+      public makeLoadingAppDao()
+   }
+
+   Database --* DatabaseIO
+
+   SqlDatabaseIO <|-- DatabaseIO
+
+  class TimeseriesDb {
+     public static connect(url, username, password)
+     public make<Multiple>Dao()
+  }
+
+  TimeseriesDb --* SqlDatabaseIO
+  note for TimeseriesDb "Uses SqlDatabaseIO static member to get 'decodes database version'"
+
+  TimeseriesDb --* Database 
+  note for TimeseriesDb "calls static getDb() to then retrieve unit conversion from the decodes database"
+
+```
+
+None of those classes have a constructor that takes a connection or a `javax.sql.DataSource`. Additionally with the current implementations, specifically the XML database it's rather difficult to just make that leap.
+
+# Possible direction
+
+A recent test was done using Apache Calcite that allows users to implement a few functions and wrap any data source within SQL calls.
+If front the XML database with this library we can move to the following:
+
+```mermaid
+---
+Possible future
+---
+classDiagram
+   class DcsDatabase [abstract or interface] {
+     private javax.sql.DataSource ds "Or JDBI handle"
+     public DcsDatabase(javax.sql.DataSource)
+     public <T extends DaoBase> T getDao(Class<? extends Dao> daoType);
+     other baseline functions
+   }
+   note for DcsDatabase "Possibly decodes.db.Database becomes this but for now a different name is less confusing."
+   note for DcsDatabase "getDao could be a single concrete implementation that checks for an interface supporting the daoType and does appropriate casting to retrieve a given implementations concrete implementation."
+
+   class SupportsEnumDao[interface] {
+     public EnumDao getDao();
+   }
+
+   OpenDCSDcsDatabase <!-- DcsDatabase
+   OpenDCSDcsDatabase <!-- SupportsEnumDao
