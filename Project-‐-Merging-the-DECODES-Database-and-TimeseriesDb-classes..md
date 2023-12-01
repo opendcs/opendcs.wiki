@@ -58,18 +58,42 @@ If front the XML database with this library we can move to the following:
 Possible future
 ---
 classDiagram
-   class DcsDatabase [abstract or interface] {
-     private javax.sql.DataSource ds "Or JDBI handle"
-     public DcsDatabase(javax.sql.DataSource)
-     public <T extends DaoBase> T getDao(Class<? extends Dao> daoType);
+   class DcsDatabase["abstract class/interface DcsDatabase"] {
+     private javax.sql.DataSource ds : Or JDBI handle
+     protected DcsDatabase(javax.sql.DataSource)
+     public <T extends DaoBase> T getDao(Class<? extends Dao> daoType) : Likely a concrete implementation that uses reflection on "this"
      other baseline functions
    }
    note for DcsDatabase "Possibly decodes.db.Database becomes this but for now a different name is less confusing."
-   note for DcsDatabase "getDao could be a single concrete implementation that checks for an interface supporting the daoType and does appropriate casting to retrieve a given implementations concrete implementation."
 
-   class SupportsEnumDao[interface] {
-     public EnumDao getDao();
+   class SupportsEnumDao["interface"] {
+     public EnumDao getDao()
    }
 
-   OpenDCSDcsDatabase <!-- DcsDatabase
-   OpenDCSDcsDatabase <!-- SupportsEnumDao
+   OpenDCSDcsDatabase --|> DcsDatabase : extends
+   OpenDCSDcsDatabase --|> SupportsEnumDao : implements
+```
+
+Given the above design anywhere the needs an EnumDao would just do the following:
+(This assumes some other improvements like a ServiceLoader for the actual databases and `DecodesSettings` not being a singleton.
+
+```java
+...
+// Initial setup
+DcsDatabase db = DcsDatabase.createDatabase(decodesSettings);
+...
+App app = new App(db);
+app.run();
+
+...
+// within App
+try(EnumDao dao = db.getDao(EnumDao.class))
+{
+   DbEnum dbEnum = dao.getByName("season");
+   // other operations
+}
+
+...
+```
+
+It may also make sense to create a version of the DAOs and getDao that take a java.sql.Connection/org.jdbi.Handle. It's fairly often that we'll be doing multiple operations to the data and by being able to ensure we have a single connection we can then handle transactions correctly. Right now pretty much everything is autocommit which *can* leave things in an overall bad state.
