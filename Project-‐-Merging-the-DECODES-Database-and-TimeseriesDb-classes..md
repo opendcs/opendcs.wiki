@@ -104,3 +104,5 @@ try(EnumDao dao = db.getDao(EnumDao.class))
 ```
 
 It may also make sense to create a version of the DAOs and getDao that take a java.sql.Connection/org.jdbi.Handle. It's fairly often that we'll be doing multiple operations to the data and by being able to ensure we have a single connection we can then handle transactions correctly. Right now pretty much everything is autocommit which *can* leave things in an overall bad state.
+
+The idea of apache calcite also may not even be required. Several of the XML DB operations are already wrapped within a DAO like object. It would be reasonable to just throw an exception on anything that actually tried to assume a java.sql.Connection instance which would primarily be downstream usages such as an algorithm.
