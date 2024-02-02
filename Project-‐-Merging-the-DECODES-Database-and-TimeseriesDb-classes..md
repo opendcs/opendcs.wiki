@@ -55,7 +55,7 @@ classDiagram
 
 None of those classes have a constructor that takes a connection or a `javax.sql.DataSource`. Additionally with the current implementations, specifically the XML database it's rather difficult to just make that leap.
 
-# Possible direction
+# Possible direction (Everything is SQL, or at least a DAO)
 
 A recent test was done using Apache Calcite that allows users to implement a few functions and wrap any data source within SQL calls.
 If front the XML database with this library we can move to the following:
@@ -65,19 +65,20 @@ If front the XML database with this library we can move to the following:
 Possible future
 ---
 classDiagram
-   class DcsDatabase["abstract class/interface DcsDatabase"] {
+   class Database["abstract class/interface DcsDatabase"] {
      private javax.sql.DataSource ds : Or JDBI handle
-     protected DcsDatabase(javax.sql.DataSource)
+     protected Database(javax.sql.DataSource)
      public <T extends DaoBase> T getDao(Class<? extends Dao> daoType) : Likely a concrete implementation that uses reflection on "this"
+     ...
      other baseline functions
    }
-   note for DcsDatabase "Possibly decodes.db.Database becomes this but for now a different name is less confusing."
+   note for Database "decodes.db.Database becomes this as the interface (and becomes an interface) is used in most contexts"
 
    class SupportsEnumDao["interface"] {
-     public EnumDao getDao()
+     public EnumDao getEnumDao()
    }
 
-   OpenDCSDcsDatabase --|> DcsDatabase : extends
+   OpenDCSDcsDatabase --|> Database : extends
    OpenDCSDcsDatabase --|> SupportsEnumDao : implements
 ```
 
@@ -87,7 +88,7 @@ Given the above design anywhere the needs an EnumDao would just do the following
 ```java
 ...
 // Initial setup
-DcsDatabase db = DcsDatabase.createDatabase(decodesSettings);
+Database db = Database.createDatabase(decodesSettings);
 ...
 App app = new App(db);
 app.run();
@@ -103,6 +104,8 @@ try(EnumDao dao = db.getDao(EnumDao.class))
 ...
 ```
 
-It may also make sense to create a version of the DAOs and getDao that take a java.sql.Connection/org.jdbi.Handle. It's fairly often that we'll be doing multiple operations to the data and by being able to ensure we have a single connection we can then handle transactions correctly. Right now pretty much everything is autocommit which *can* leave things in an overall bad state.
+It may also make sense to create a version of the DAOs and get<Type>Dao that take a java.sql.Connection/org.jdbi.Handle. It's fairly often that we'll be doing multiple operations to the data and by being able to ensure we have a single connection we can then handle transactions correctly. Right now pretty much everything is autocommit which *can* leave things in an overall bad state.
 
-The idea of apache calcite also may not even be required. Several of the XML DB operations are already wrapped within a DAO like object. It would be reasonable to just throw an exception on anything that actually tried to assume a java.sql.Connection instance which would primarily be downstream usages such as an algorithm.
+The idea of Apache Calcite also may not even be required. Several of the XML DB operations are already wrapped within a DAO like object. It would be reasonable to just throw an exception on anything that actually tried to assume a java.sql.Connection instance which would primarily be downstream usages such as an algorithm. Additionally, while reads were fairly trivial to setup with Calcite, I discovered that implementing insert, update, and delete are more difficult. Likely no insurmountable but may not be worth the effort.
+
+
