@@ -108,4 +108,13 @@ It may also make sense to create a version of the DAOs and get<Type>Dao that tak
 
 The idea of Apache Calcite also may not even be required. Several of the XML DB operations are already wrapped within a DAO like object. It would be reasonable to just throw an exception on anything that actually tried to assume a java.sql.Connection instance which would primarily be downstream usages such as an algorithm. Additionally, while reads were fairly trivial to setup with Calcite, I discovered that implementing insert, update, and delete are more difficult. Likely no insurmountable but may not be worth the effort.
 
+# Possible direction (Everything Derives from decodes.db.Database, and becomes DAOs with no public fields.)
+
+A quick experiment showed that having TimeseriesDb extend decodes.db.Database and having the TimeseriesDb constructor initialize the DecodesDatabase did not on it's own break anything. This provides for a relatively simple path towards having a single interface to the database.
+
+The current idea that will be taken a little further in later development efforts by implementing the proposed templated getDao function in the previous section. Given that all actual access and creation would then be handled through the "Database" instance we can suffer keeping the public members a bit longer as the sections that need only DECODES already just take (or can be converted to take) decodes.db.Database and the TimeseriesDb implementations either just use the available interface methods or the areas that call the static `Database::getDb` can be shorted to the "public" member directly, a `TimeseriesDb::getDecodesDb` or a simple cast as the instance as appropriate to a section of code.
+
+I think the largest effort is going to be the GUI elements to use constructor based dependency injection instead of static field references. The work itself is not generally difficult, this has been done in a few places already, but the volume is rather large and will take time.
+
+But this particular change makes it easier to move from the DatabaseIO to the DAO concept independent of or in coordination with those efforts.
 
