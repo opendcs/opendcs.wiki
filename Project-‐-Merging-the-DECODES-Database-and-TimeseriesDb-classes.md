@@ -5,7 +5,7 @@ To simplify various database operations. Currently two "independent" database cl
 `decodes.db.Database` requires a `DatabaseIO` implementation and supports an XML implementation and has multiple public members for data.
 `decodes.tsdb.TimeseriesDb` supports some of the DECODES data directly with DAO objects and others requires the Database for others.
 
-Additional a non-zero number of subordinate objects call the static `Database::getDb()` to initialize themselves as owned by a given instance. `decodes.db.Database` basically acts as a singleton but if you look a DbImport two instances *do* need to be maintained, one to read the XML export file and another to stuff the data in.
+Additional a non-zero number of subordinate objects call the static `Database::getDb()` to initialize themselves as owned by a given instance. `decodes.db.Database` basically acts as a singleton but if you look at DbImport two instances *do* need to be maintained, one to read the XML export file and another to stuff the data in.
 
 To simplify things it would be good to merge to a single `DcsDatabase` the contains a minimal set of features that each implementation must provide, or it's possible that a simple abstract class with some concrete implementations of a few things would suffice.
 
