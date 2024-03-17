@@ -118,3 +118,57 @@ I think the largest effort is going to be the GUI elements to use constructor ba
 
 But this particular change makes it easier to move from the DatabaseIO to the DAO concept independent of or in coordination with those efforts.
 
+And initial PR, https://github.com/opendcs/opendcs/pull/520, shows this approach to be practical. There's still a little work required to fully short out when the global instance can be fully removed. Moving the existing DatabaseIO/Database infrastructure to the DAI/DAOs is likely required due to how embedded the concept of the global singleton of database is. NOTE: for the diagram, the names/parameters may not match the PR exactly, right now just trying to get the gist across.
+
+```mermaid
+---
+Active PR
+---
+classDiagram
+   class DatabaseIO
+      private DecodesSettings settings
+
+      DatabaseIO : public static makeDatabaseIO(DecodesSettings settings, Properties Credentials)
+      
+
+   class Database {
+      private static Database _db 
+     
+      private DatabaseIO dbIo
+
+      public EnumList enumList
+       ... Additional data lists
+      public makeLoadingAppDao()
+
+      ... TODO
+      <T extends DaiBase> T getDao(T daoType) throws NotSupportedException
+   }
+
+   Database --* DatabaseIO
+
+   SqlDatabaseIO --|> DatabaseIO
+   SqlDatabaseIO --|> DatabaseConnectionOwner
+
+  class TimeSeriesDb {    
+     public TimeSeriesDb(javax.sql.DataSource, DecodesSettings settings)
+  }
+
+  TimeSeriesDb --|> DatabaseConnectionOwner
+  TimeSeriesDb --|> Database
+  TimeSeriesDb --* SqlDatabaseIO
+  note for TimeSeriesDb "Constructor is now responsible for setting up\nthe instances DatabaseIO until further standardization."
+
+  class XmlDatabase {
+     public TimeSeriesDb(javax.sql.DataSource, DecodesSettings settings)
+  }
+
+  XmlDatabase --|> Database
+  note for XmlDatabase "Primary purpose is unification of database creation.\nMaybe used to implement otherwise 'TimeSeriesDb' features even for 'XML'."
+
+  class DatabaseProvider {
+     canCreate(DecodesSettings setting)
+     create(DecodesSettings setting, javax.sql.DataSource)
+  }
+
+```
+
