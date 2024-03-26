@@ -13,7 +13,6 @@ ReadTheDocs Site: https://opendcs-env.readthedocs.io/en/latest/index.html (Under
 See the html files in OpenDCS install directories.  For example, if OpenDCS is installed on a C drive in a folder called OPENDCS, see C:\OPENDCS\doc\html\index.html or <installpath>\doc\html\index.html . 
 
 # Legacy Documents:
-select pdfs and docx: https://github.com/opendcs/opendcs/wiki/Legacy-Documents
 
 Quick Start (Feb-2016): [OPENDCS6-QuickStart.pdf](https://github.com/opendcs/opendcs/files/14764780/OPENDCS6-QuickStart.pdf)
 
