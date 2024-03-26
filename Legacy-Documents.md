@@ -14,19 +14,19 @@ Routing & Scheduling Guide (Feb-2021): [OPENDCS6-Routing-Scheduling-Guide.pdf](h
 
 Snotel Addendum:
 
-Time Series Database (Mar-2020): [OPENDCS6-OpenTSDB.pdf](https://github.com/opendcs/opendcs/files/14764921/OPENDCS6-OpenTSDB.pdf)
+Time Series Database (Mar-2020 pdf): [OPENDCS6-OpenTSDB.pdf](https://github.com/opendcs/opendcs/files/14764921/OPENDCS6-OpenTSDB.pdf)
 
-Alarms (Sep-2020): [OPENDCS-Alarms.pdf](https://github.com/opendcs/opendcs/files/14764931/OPENDCS-Alarms.pdf)
+Alarms (Sep-2020 pdf): [OPENDCS-Alarms.pdf](https://github.com/opendcs/opendcs/files/14764931/OPENDCS-Alarms.pdf)
 
-CWMS Interface (Jan-2019): [OPENDCS-CWMS-Interface.pdf](https://github.com/opendcs/opendcs/files/14764944/OPENDCS-CWMS-Interface.pdf)
+CWMS Interface (Jan-2019 pdf): [OPENDCS-CWMS-Interface.pdf](https://github.com/opendcs/opendcs/files/14764944/OPENDCS-CWMS-Interface.pdf)
 
-Hydro JSON Implementation (Aug-2020):
+Hydro JSON Implementation (Aug-2020 pdf):
 
 [OPENDCS6-HydroJSON.docx](https://github.com/opendcs/opendcs/files/14763982/2020-Aug-OPENDCS6-HydroJSON.docx)
 
 [OPENDCS6-HydroJSON.pdf](https://github.com/opendcs/opendcs/files/14764013/2020-Aug-OPENDCS6-HydroJSON.pdf)
 
-DCP Monitor Maintenance (Jan-2018)
+DCP Monitor Maintenance (Jan-2018 pdf)
 
 [OPENDCS6-DCPMonitor-Maintenance-Guide.docx](https://github.com/opendcs/opendcs/files/14763981/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.docx)
 
