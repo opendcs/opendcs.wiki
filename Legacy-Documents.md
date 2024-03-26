@@ -16,28 +16,27 @@ Computation Guide (Mar-2021):
 
 [OPENDCS6-CP-UserGuide.pdf](https://github.com/opendcs/opendcs/files/14764901/OPENDCS6-CP-UserGuide.pdf)
 
+DECODES Guides (Oct-2020): 
 
-DECODES Guides: 
+[OPENDCS6-Platform-Decoding-Guide.pdf](https://github.com/opendcs/opendcs/files/14764902/OPENDCS6-Platform-Decoding-Guide.pdf)
 
+Routing & Scheduling Guide (Feb-2021):
 
-
-Routing & Scheduling Guide:
-
-
+[OPENDCS6-Routing-Scheduling-Guide.pdf](https://github.com/opendcs/opendcs/files/14764909/OPENDCS6-Routing-Scheduling-Guide.pdf)
 
 Snotel Addendum:
 
+Time Series Database (Mar-2020):
 
+[OPENDCS6-OpenTSDB.pdf](https://github.com/opendcs/opendcs/files/14764921/OPENDCS6-OpenTSDB.pdf)
 
-Time Series Database:
+Alarms (Sep-2020):
 
+[OPENDCS-Alarms.pdf](https://github.com/opendcs/opendcs/files/14764931/OPENDCS-Alarms.pdf)
 
+CWMS Interface (Jan-2019): 
 
-Alarms:
-
-
-
-CWMS Interface: 
+[OPENDCS-CWMS-Interface.pdf](https://github.com/opendcs/opendcs/files/14764944/OPENDCS-CWMS-Interface.pdf)
 
 
 [2016-Feb-OPENDCS6-DCPMonitor-User-Guide.docx](https://github.com/opendcs/opendcs/files/14763979/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.docx)
