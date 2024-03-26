@@ -1,14 +1,14 @@
-Quick Start:
+Quick Start (Feb-2016)
 
-[OPENDCS6-QuickStart.pdf (Feb-2016)](https://github.com/opendcs/opendcs/files/14764780/OPENDCS6-QuickStart.pdf)
+[OPENDCS6-QuickStart.pdf](https://github.com/opendcs/opendcs/files/14764780/OPENDCS6-QuickStart.pdf)
 
-Install Guide: 
+Install Guide (Apr-2020): 
 
-[OPENDCS6-Installation-Guide.pdf (Apr-2020)](https://github.com/opendcs/opendcs/files/14764795/OPENDCS6-Installation-Guide.pdf)
+[OPENDCS6-Installation-Guide.pdf](https://github.com/opendcs/opendcs/files/14764795/OPENDCS6-Installation-Guide.pdf)
 
-LRGS Guide:
+LRGS Guide (May-2017):
 
-[OPENDCS-LRGS-UserGuide.pdf (May-2017)](https://github.com/opendcs/opendcs/files/14764802/OPENDCS-LRGS-UserGuide.pdf)
+[OPENDCS-LRGS-UserGuide.pdf](https://github.com/opendcs/opendcs/files/14764802/OPENDCS-LRGS-UserGuide.pdf)
 
 
 Computation Guide:
