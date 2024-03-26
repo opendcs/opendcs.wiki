@@ -1,5 +1,7 @@
+# About
 This page contains legacy documents. These documents are no longer being updated. They are stored here as a reference.  Many of the documents below have been migrated to the main OpenDCS ReadTheDocs website and the content is available online: https://opendcs-env.readthedocs.io/en/latest/index.html 
 
+## The following includes documents that have been migrated to ReadTheDocs pages.
 Quick Start (Feb-2016): [OPENDCS6-QuickStart.pdf](https://github.com/opendcs/opendcs/files/14764780/OPENDCS6-QuickStart.pdf)
 
 Install Guide (Apr-2020): [OPENDCS6-Installation-Guide.pdf](https://github.com/opendcs/opendcs/files/14764795/OPENDCS6-Installation-Guide.pdf)
