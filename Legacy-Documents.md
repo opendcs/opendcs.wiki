@@ -20,6 +20,8 @@ Alarms (Sep-2020 pdf): [OPENDCS-Alarms.pdf](https://github.com/opendcs/opendcs/f
 
 CWMS Interface (Jan-2019 pdf): [OPENDCS-CWMS-Interface.pdf](https://github.com/opendcs/opendcs/files/14764944/OPENDCS-CWMS-Interface.pdf)
 
+## The following includes documents that have not been migrated to ReadTheDocs pages.
+
 Hydro JSON Implementation (Aug-2020 pdf & docx): [OPENDCS6-HydroJSON.pdf](https://github.com/opendcs/opendcs/files/14764013/2020-Aug-OPENDCS6-HydroJSON.pdf) & [OPENDCS6-HydroJSON.docx](https://github.com/opendcs/opendcs/files/14763982/2020-Aug-OPENDCS6-HydroJSON.docx)
 
 DCP Monitor Maintenance (Jan-2018 pdf & docx): [OPENDCS6-DCPMonitor-Maintenance-Guide.pdf](https://github.com/opendcs/opendcs/files/14764003/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.pdf) & [OPENDCS6-DCPMonitor-Maintenance-Guide.docx](https://github.com/opendcs/opendcs/files/14763981/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.docx)
