@@ -1,7 +1,7 @@
 # About
 This page contains legacy documents. These documents are no longer being updated. They are stored here as a reference.  Many of the documents below have been migrated to the main OpenDCS ReadTheDocs website and the content is available online: https://opendcs-env.readthedocs.io/en/latest/index.html 
 
-## The following includes documents that have been migrated to ReadTheDocs pages.
+## Documents with content migrated to ReadTheDocs pages.
 Quick Start (Feb-2016): [OPENDCS6-QuickStart.pdf](https://github.com/opendcs/opendcs/files/14764780/OPENDCS6-QuickStart.pdf)
 
 Install Guide (Apr-2020): [OPENDCS6-Installation-Guide.pdf](https://github.com/opendcs/opendcs/files/14764795/OPENDCS6-Installation-Guide.pdf)
@@ -20,7 +20,7 @@ Alarms (Sep-2020 pdf): [OPENDCS-Alarms.pdf](https://github.com/opendcs/opendcs/f
 
 CWMS Interface (Jan-2019 pdf): [OPENDCS-CWMS-Interface.pdf](https://github.com/opendcs/opendcs/files/14764944/OPENDCS-CWMS-Interface.pdf)
 
-## The following includes documents that have not been migrated to ReadTheDocs pages.
+## Documents not migrated to ReadTheDocs pages.
 
 Hydro JSON Implementation (Aug-2020 pdf & docx): [OPENDCS6-HydroJSON.pdf](https://github.com/opendcs/opendcs/files/14764013/2020-Aug-OPENDCS6-HydroJSON.pdf) & [OPENDCS6-HydroJSON.docx](https://github.com/opendcs/opendcs/files/14763982/2020-Aug-OPENDCS6-HydroJSON.docx)
 
