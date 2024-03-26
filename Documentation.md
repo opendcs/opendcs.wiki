@@ -1,4 +1,4 @@
-Getting started with OpenDCS?  The most up to date documentation will be on the OpenDCS ReadTheDocs site.  Alternatively, users can look in the doc folder in existing OpenDCS installations.  The later documentation will only include the documentation that was updated as of the release.  Lastly, some users are familiar with the legacy pdf or docx files.  These are no longer 
+Getting started with OpenDCS?  The most up to date documentation will be on the OpenDCS ReadTheDocs site.  Alternatively, users can look in the doc folder in existing OpenDCS installations.  The later documentation will only include the documentation that was updated as of the release.  Lastly, some users are familiar with the legacy pdf or docx files.  These are no longer updated.  Select files are uploaded on this page as a reference.  Much of the relevant content in legacy documents has been migated to the ReadTheDocs (html) format.
 
 
 # ReadTheDocs Documentation (On-line):
