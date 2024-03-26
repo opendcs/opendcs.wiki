@@ -12,18 +12,30 @@ LRGS Guide (May-2017):
 
 [OPENDCS-LRGS-UserGuide.pdf](https://github.com/opendcs/opendcs/files/14764802/OPENDCS-LRGS-UserGuide.pdf)
 
+Computation Guide (Mar-2021):
 
-Computation Guide:
+[OPENDCS6-CP-UserGuide.pdf](https://github.com/opendcs/opendcs/files/14764901/OPENDCS6-CP-UserGuide.pdf)
+
 
 DECODES Guides: 
 
+
+
 Routing & Scheduling Guide:
+
+
 
 Snotel Addendum:
 
+
+
 Time Series Database:
 
+
+
 Alarms:
+
+
 
 CWMS Interface: 
 
