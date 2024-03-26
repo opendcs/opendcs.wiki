@@ -38,18 +38,24 @@ CWMS Interface (Jan-2019):
 
 [OPENDCS-CWMS-Interface.pdf](https://github.com/opendcs/opendcs/files/14764944/OPENDCS-CWMS-Interface.pdf)
 
+Hydro JSON Implementation (Aug-2020):
 
-[2016-Feb-OPENDCS6-DCPMonitor-User-Guide.docx](https://github.com/opendcs/opendcs/files/14763979/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.docx)
+[OPENDCS6-HydroJSON.docx](https://github.com/opendcs/opendcs/files/14763982/2020-Aug-OPENDCS6-HydroJSON.docx)
 
-[2016-Feb-OPENDCS6-DCPMonitor-User-Guide.pdf](https://github.com/opendcs/opendcs/files/14764010/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.pdf)
+[OPENDCS6-HydroJSON.pdf](https://github.com/opendcs/opendcs/files/14764013/2020-Aug-OPENDCS6-HydroJSON.pdf)
+
+DCP Monitor Maintenance (Jan-2018)
+
+[OPENDCS6-DCPMonitor-Maintenance-Guide.docx](https://github.com/opendcs/opendcs/files/14763981/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.docx)
+
+[OPENDCS6-DCPMonitor-Maintenance-Guide.pdf](https://github.com/opendcs/opendcs/files/14764003/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.pdf)
+
+DCP Monitor User Guide (Feb-2016)
+[OPENDCS6-DCPMonitor-User-Guide.docx](https://github.com/opendcs/opendcs/files/14763979/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.docx)
+
+[OPENDCS6-DCPMonitor-User-Guide.pdf](https://github.com/opendcs/opendcs/files/14764010/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.pdf)
 
 
 
-[2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.docx](https://github.com/opendcs/opendcs/files/14763981/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.docx)
-
-[2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.pdf](https://github.com/opendcs/opendcs/files/14764003/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.pdf)
 
 
-[2020-Aug-OPENDCS6-HydroJSON.docx](https://github.com/opendcs/opendcs/files/14763982/2020-Aug-OPENDCS6-HydroJSON.docx)
-
-[2020-Aug-OPENDCS6-HydroJSON.pdf](https://github.com/opendcs/opendcs/files/14764013/2020-Aug-OPENDCS6-HydroJSON.pdf)
