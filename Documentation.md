@@ -37,3 +37,7 @@ Hydro JSON Implementation (Aug-2020 pdf & docx): [OPENDCS6-HydroJSON.pdf](https:
 DCP Monitor Maintenance (Jan-2018 pdf & docx): [OPENDCS6-DCPMonitor-Maintenance-Guide.pdf](https://github.com/opendcs/opendcs/files/14764003/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.pdf) & [OPENDCS6-DCPMonitor-Maintenance-Guide.docx](https://github.com/opendcs/opendcs/files/14763981/2018-Jan-OPENDCS6-DCPMonitor-Maintenance-Guide.docx)
 
 DCP Monitor User Guide (Feb-2016 pdf and docx): [OPENDCS6-DCPMonitor-User-Guide.pdf](https://github.com/opendcs/opendcs/files/14764010/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.pdf) & [OPENDCS6-DCPMonitor-User-Guide.docx](https://github.com/opendcs/opendcs/files/14763979/2016-Feb-OPENDCS6-DCPMonitor-User-Guide.docx)
+
+[Time Series Computation Processor Algorithm Developer's Guide](https://github.com/user-attachments/files/16802076/CCP-DevGuide-DTK-5.1.pdf)
+
+
