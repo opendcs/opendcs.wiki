@@ -1,6 +1,6 @@
 This is a place to reference various meetings, discussion, and presentations that may have happened.
 
-# 2024 Fall: OpenDCS In-Person Workshop - Sep 17-19, Moline, IL (Western Illinois University)
+# 2024 Fall: In-Person: Sep 17-19, Moline, IL (Western Illinois University)
 The Sub OpenDCS Working Group and USACE Development Team will be hosting a workshop this coming Fall September 17-19 (Tues-Thu). It will be held in Moline, IL.  Please see attached documentation to learn more about the goals of the workshop and tentative agenda.  Registration is required.  Please use the link: https://forms.osi.apps.mil/r/VF9NWFa81L to register by Friday May 10th, 2024.
 
 [OpenDCS_2024_Workshop_Sep17-19_Info.pdf](https://github.com/opendcs/opendcs/files/14948309/OpenDCS_2024_Workshop_Sep17-19_Info.1.pdf)
@@ -11,7 +11,7 @@ The Sub OpenDCS Working Group and USACE Development Team will be hosting a works
 
 ## Thursday 9/19/24
 
-# 2023 Fall: OpenDCS Virtual Workshop - Aug 29
+# 2023 Fall: Virtual- Aug 29
 [OpenDCS Virtual Workshop Agenda (8-29-23).pdf](https://github.com/opendcs/opendcs/files/12475376/OpenDCS.Virtual.Workshop.8-29-23.pdf)
 
 [Webinar_OPENDCS_WebScrappingOverview_2023_08-29.pptx](https://github.com/opendcs/opendcs/files/12475391/Webinar_OPENDCS_WebScrappingOverview_2023_08-29.pptx)
@@ -22,7 +22,7 @@ The Sub OpenDCS Working Group and USACE Development Team will be hosting a works
 
 [Notes - Virtual OpenDCS Workshop.pdf](https://github.com/opendcs/opendcs/files/12475502/Notes.-.Virtual.OpenDCS.Workshop.pdf)
 
-# OpenDCS Virtual Workshop 11/1/2022
+# 2022 Fall: OpenDCS Virtual Workshop - Nov 1
 [CO-OPS OPENDCS Migration.pdf](https://github.com/opendcs/opendcs/files/9922584/CO-OPS.OPENDCS.Migration.pdf)
 
 [CO-OPS Primary Data Pathways.pdf](https://github.com/opendcs/opendcs/files/9922585/CO-OPS.Primary.Data.Pathways.pdf)
@@ -34,7 +34,7 @@ The Sub OpenDCS Working Group and USACE Development Team will be hosting a works
 [Agenda - OpenDCS Virtual Workshop.pdf](https://github.com/opendcs/opendcs/files/9922595/Agenda.-.OpenDCS.Virtual.Workshop.pdf)
 
 
-# At HEC 26th to 28th 2022
+# 2022 Spring: In-Person - Davis, CA (HEC) Apr 26-28
 
 The USACE Hydrologic Engineering Center hosted a 3 days in-person and web based workshop for users and developers to discuss current and future issues with OpenDCS.
 
