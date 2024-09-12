@@ -1,13 +1,17 @@
 This is a place to reference various meetings, discussion, and presentations that may have happened.
 
-# 2024 Fall OpenDCS Workshop - Sep 17-19, Moline, IL: Registration is required
+# 2024 Fall: OpenDCS In-Person Workshop - Sep 17-19, Moline, IL (Western Illinois University)
 The Sub OpenDCS Working Group and USACE Development Team will be hosting a workshop this coming Fall September 17-19 (Tues-Thu). It will be held in Moline, IL.  Please see attached documentation to learn more about the goals of the workshop and tentative agenda.  Registration is required.  Please use the link: https://forms.osi.apps.mil/r/VF9NWFa81L to register by Friday May 10th, 2024.
 
 [OpenDCS_2024_Workshop_Sep17-19_Info.pdf](https://github.com/opendcs/opendcs/files/14948309/OpenDCS_2024_Workshop_Sep17-19_Info.1.pdf)
 
-If you have any questions, please feel free to reach out.
+## Tuesday 9/17/24
 
-# OpenDCS Virtual Workshop 8/29/2023
+## Wednesday 9/18/24
+
+## Thursday 9/19/24
+
+# 2023 Fall: OpenDCS Virtual Workshop - Aug 29
 [OpenDCS Virtual Workshop Agenda (8-29-23).pdf](https://github.com/opendcs/opendcs/files/12475376/OpenDCS.Virtual.Workshop.8-29-23.pdf)
 
 [Webinar_OPENDCS_WebScrappingOverview_2023_08-29.pptx](https://github.com/opendcs/opendcs/files/12475391/Webinar_OPENDCS_WebScrappingOverview_2023_08-29.pptx)
