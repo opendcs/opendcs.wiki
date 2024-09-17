@@ -5,6 +5,9 @@ The Sub OpenDCS Working Group and USACE Development Team will be hosting a works
 
 [OpenDCS_2024_Workshop_Sep17-19_Info.pdf](https://github.com/opendcs/opendcs/files/14948309/OpenDCS_2024_Workshop_Sep17-19_Info.1.pdf)
 
+Survey Day 1: 
+https://forms.osi.apps.mil/r/aNNAxCSxdE 
+
 ## Tuesday 9/17/24
 
 ## Wednesday 9/18/24
