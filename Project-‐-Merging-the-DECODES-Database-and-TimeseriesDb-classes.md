@@ -1,5 +1,10 @@
 # Purpose
 
+NOTE: this is now a smidge behind and will be updated soon. See https://github.com/opendcs/opendcs/pull/681 for the new implementation:
+Specially this class: https://github.com/opendcs/opendcs/pull/681/files#diff-3a5ea2216fc531999020381d512fcb6de188592883822d12443347e37bf4de6cR8
+
+---------------
+
 To simplify various database operations. Currently two "independent" database classes `decodes.db.Database`  and `decodes.tsdb.Timeseries` are required depending on the exact operations.
 
 `decodes.db.Database` requires a `DatabaseIO` implementation and supports an XML implementation and has multiple public members for data.
