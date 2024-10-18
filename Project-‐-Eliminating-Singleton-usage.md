@@ -22,3 +22,7 @@ There are some GUI tests in place so there is now a framework for getting setup.
 The SiteListPanel and Dialog appear to be the easier contender for migrating away from static references. It only uses `Enum`, `EnumValues`, and `Sites` who's retrieve can be trivially changed to functions in a "DecodesDatabase" interface.
 
 This particular GUI also looks ripe for general improvement in code flow and determining how and what it renders. Once those above changes are in place and tests are written that will be a good next step; such as for CWMS dynamic columns for aliases and using the builtin Jtable sorting.
+
+UPDATE: 2024-10-18
+
+Over the last few months we've been needing to correct general GUI behavior and have been updating the various Models/Panels/Controllers/etc to take `Database` or `TimeseriesDb` as a parameter instead of getting the singleton. This will continue over time.
