@@ -66,15 +66,22 @@ classDiagram
      +DecodesSettings getSettings() : Retrieve the general application settings for this instance.
      +Database getDecodesDatabase() : Stop gap for transition
      +TimeSeriesDb getTimeSeriesDb() : Stop gap for transition
+     +DataAccessKey getDataAccess() : Idea from HEC-CWMS-Data-Access library to wrap connections/credentials/etc for multiple implementations
 
      +~T extends DaoBase~ T getDao(Class~? extends Dao~ daoType) : Likely a concrete implementation that uses reflection on "this"
-
-     +Map~Class~? extends DaoBase~, T~ getDaos(Class~? extends Dao~... daoTypes) : maybe ?
-
+     
      ...
      other baseline functions
    }
 
+   class EnumDao
+
+   class Dao {
+      +DbEnum getById(Dbkey) : Dao is stateful
+      +DbEnum getById(DataAccessKey, DbKey) : Dao is stateless
+   }
+
+   EnumDao <|-- Dao
 
    class SupportsEnumDao["interface"] {
      public EnumDao getEnumDao()
@@ -83,9 +90,6 @@ classDiagram
    OpenDCSDcsDatabase --|> Database : extends    
    OpenDCSDcsDatabase --|> SupportsEnumDao : implements
 ```
-
-Given the above design anywhere the needs an EnumDao would just do the following:
-(This assumes some other improvements like a ServiceLoader for the actual databases and `DecodesSettings` not being a singleton.
 
 ```java
 ...
@@ -96,25 +100,35 @@ App app = new App(db);
 app.run();
 
 ...
-// within App
+// within App (stateful)
 try(EnumDao dao = db.getDao(EnumDao.class))
 {
    DbEnum dbEnum = dao.getByName("season");
    // other operations
 }
 
+... or (stateless
+
+public App(db)
+{
+   this.db = db;
+   this.enumDao = db.getDao(EnumDao.class);
+}
+
+... some method
+DbEnum enum = enumDao.getById(db.getDataAccessKey(), <the id>);
+
 ...
 ```
 
-It may also make sense to create a version of the DAOs and get<Type>Dao that take a java.sql.Connection/org.jdbi.Handle. It's fairly often that we'll be doing multiple operations to the data and by being able to ensure we have a single connection we can then handle transactions correctly. Right now pretty much everything is autocommit which *can* leave things in an overall bad state.
-
-This design does also make the DAOs stateful, which it likely makes sense to get away from. Initial work will likely not go this far but any developer working on this should keep it and mind if something comes to a head.
-
 Making the DAOs stateless and always take a "data-access-key" (term used by CWMS), or just the OpenDcsDatabase instance, it will be easier to deal with transactions and multi backend implementations. (CWMS has a goal of using it's CDA REST API for data (locations, timeseries, ratings, etc) and Postgres for the Comps/Routings/algo/etc. Which not possible, or at least not easy, in any of the current schemes.
 
-This will more work that previous designs were we treated the existing `decodes.db.Database` as the "interface" during the transition, but will allow for a cleaner separation of efforts.
+This will be more work that previous designs were we treated the existing `decodes.db.Database` as the "interface" during the transition, but will allow for a cleaner separation of efforts.
+
+I'm fairly confident we can find a way to introduce the access-key (I'm open to better names) without initial drastic changes to the interfaces. Maybe add to the DAI interfaces and have the non-access key versions use the `DatabaseConnectionOwner` instance provide the appropriate information. Not ideal but gets us there without changing literally every DAO and usage all at once.
 
 ## Current interface for DatabaseService:
+
 ```mermaid
 ---
 Current DatabaseService design, subject to change, likely minor.
