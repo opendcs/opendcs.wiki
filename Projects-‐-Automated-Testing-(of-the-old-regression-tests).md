@@ -15,7 +15,7 @@ HDB will likely need similar test; however, the number for "old test name" here 
 |009||Validation where input and output refer to same time series|--|
 |010||Test Choose One Algorithm|--|
 |011||Test Bridge Clearance Algorithm|--|
-|012|CompProcTestIT::test_incremental_precip|Precip Computations|--|Staged||Staged|
+|012|CompProcTestIT::test_incremental_precip|Precip Computations|--|done||Staged|
 |013||?|
 |014||CwmsRating computation|--|--|--||--|--|
 |015||CwmsRating multiple independent parameters|--|--|--||--|--|
