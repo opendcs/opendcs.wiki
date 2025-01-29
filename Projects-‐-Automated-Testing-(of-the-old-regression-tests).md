@@ -4,8 +4,8 @@ HDB will likely need similar test; however, the number for "old test name" here 
 
 |Old Test Name|New Test Name|Description|XML|OpenDCS-Postgres|OpenDCS-Oracle|CWMS|HDB|Sqlite (future 8.0+)|
 |-------------|-------------|-----------|---|----------------|--------------|----|---|--------------------|
-|001          |DecodesTest::test_humanReadable|Read file data for OKVI4 and convert to human-readable|done|done| |staged| |  |
-|002||Read data and store into time series database|--|||
+|001          |DecodesTest::test_humanReadable|Read file data for OKVI4 and convert to human-readable|done|done|done|done| |  |
+|002||Read data and store into time series database|--|done|done||done|
 |003||Test aggregate upper/lower bounds for closed and open intervals|--|
 |004||Test group-triggering of computations|--
 |005||Test subsample to hourly followed by 24-hour running average|--|
@@ -15,7 +15,7 @@ HDB will likely need similar test; however, the number for "old test name" here 
 |009||Validation where input and output refer to same time series|--|
 |010||Test Choose One Algorithm|--|
 |011||Test Bridge Clearance Algorithm|--|
-|012|CompProcTestIT::test_incremental_precip|Precip Computations|--|done||Staged|
+|012|CompProcTestIT::test_incremental_precip|Precip Computations|--|done|done|done|
 |013||?|
 |014||CwmsRating computation|--|--|--||--|--|
 |015||CwmsRating multiple independent parameters|--|--|--||--|--|
