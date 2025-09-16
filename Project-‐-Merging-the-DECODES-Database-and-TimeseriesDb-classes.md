@@ -64,11 +64,10 @@ Current Direction
 classDiagram
    class OpenDcsDatabase["abstract class/interface OpenDcsDatabase"] {
      +DecodesSettings getSettings() : Retrieve the general application settings for this instance.
-     +Database getDecodesDatabase() : Stop gap for transition
-     +TimeSeriesDb getTimeSeriesDb() : Stop gap for transition
-     +DataAccessKey getDataAccess() : Idea from HEC-CWMS-Data-Access library to wrap connections/credentials/etc for multiple implementations
+     +Optional<T> getLegacyDatabase(Class<T> clazz) : Stop gap for transition
+     +DataTransaction newTransaction() : Idea from HEC-CWMS-Data-Access library to wrap connections/credentials/etc for multiple implementations
 
-     +~T extends DaoBase~ T getDao(Class~? extends Dao~ daoType) : Likely a concrete implementation that uses reflection on "this"
+     +~T extends DaoBase~ Optional<T> getDao(Class~? extends Dao~ daoType) : Likely a concrete implementation that uses reflection on "this"
      
      ...
      other baseline functions
@@ -78,7 +77,7 @@ classDiagram
 
    class Dao {
       +DbEnum getById(Dbkey) : Dao is stateful
-      +DbEnum getById(DataAccessKey, DbKey) : Dao is stateless
+      +DbEnum getById(DataTransaction, DbKey) : Dao is stateless
    }
 
    EnumDao <|-- Dao
@@ -101,7 +100,7 @@ app.run();
 
 ...
 // within App (stateful)
-try(EnumDao dao = db.getDao(EnumDao.class))
+try(EnumDao dao = db.getDao(EnumDao.class).get())
 {
    DbEnum dbEnum = dao.getByName("season");
    // other operations
@@ -112,12 +111,14 @@ try(EnumDao dao = db.getDao(EnumDao.class))
 public App(db)
 {
    this.db = db;
-   this.enumDao = db.getDao(EnumDao.class);
+   this.enumDao = db.getDao(EnumDao.class).get();
 }
 
 ... some method
-DbEnum enum = enumDao.getById(db.getDataAccessKey(), <the id>);
-
+try(DataTransaction tx = db.newTransaction())
+{
+DbEnum enum = enumDao.getById(tx, <the id>);
+}
 ...
 ```
 
